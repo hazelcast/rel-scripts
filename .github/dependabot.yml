@@ -9,5 +9,6 @@ updates:
   - package-ecosystem: "pip"
     directories:
       - "/**/*"
+    target-branch: "master"
     schedule:
       interval: "daily"
