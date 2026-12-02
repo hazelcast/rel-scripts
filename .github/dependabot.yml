@@ -5,3 +5,8 @@ updates:
     target-branch: "master"
     schedule:
       interval: "daily"
+
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
