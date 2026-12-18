@@ -1,7 +1,7 @@
 ========== Current Stable
 ---
 Version: 5.7.3
-Date: ${TBC_RELEASE_DATE}
+Date: 12/18/2026
 Download_ZIP_URL: https://repository.hazelcast.com/download/hazelcast-enterprise/hazelcast-enterprise-5.7.3.zip
 Download_ZIP_Size: 853 MB
 Download_slim_ZIP_URL: https://repository.hazelcast.com/download/hazelcast-enterprise/hazelcast-enterprise-5.7.3-slim.zip
